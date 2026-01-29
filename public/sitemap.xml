@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- TODO: replace https://yourdomain.com with your real domain -->
+  <url><loc>https://yourdomain.com/</loc></url>
+  <url><loc>https://yourdomain.com/catalog</loc></url>
+  <url><loc>https://yourdomain.com/salons</loc></url>
+  <url><loc>https://yourdomain.com/masters</loc></url>
+  <url><loc>https://yourdomain.com/login</loc></url>
+  <url><loc>https://yourdomain.com/register</loc></url>
+</urlset>

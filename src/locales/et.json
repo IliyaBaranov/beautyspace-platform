@@ -1,0 +1,1039 @@
+{
+  "app": {
+    "name": "BeautySpace"
+  },
+  "nav": {
+    "home": "Avaleht",
+    "catalog": "Kataloog",
+    "salons": "Salongid",
+    "masters": "Meistrid"
+  },
+  "salons": {
+    "placesCount": "{{count}} kohta",
+    "title": "Ilusalongid",
+    "subtitle": "Vali salong töökoha rentimiseks",
+    "search": {
+      "placeholder": "Otsi nime järgi..."
+    },
+    "filters": {
+      "city": {
+        "all": "Kõik linnad"
+      }
+    },
+    "results": {
+      "found": "Leitud:",
+      "count": "salongi",
+      "empty": "Salonge ei leitud. Proovi otsingut muuta."
+    }
+  },
+  "salonDetails": {
+    "backToList": "Tagasi salongide juurde",
+    "notFound": {
+      "title": "Salongi ei leitud",
+      "back": "Tagasi nimekirja"
+    },
+    "meta": {
+      "reviews": "arvustust",
+      "workspaces": "töökohta"
+    },
+    "actions": {
+      "call": "Helista",
+      "write": "Kirjuta"
+    },
+    "tabs": {
+      "about": "Salongist",
+      "workspaces": "Töökohad",
+      "reviews": "Arvustused"
+    },
+    "about": {
+      "descriptionTitle": "Kirjeldus",
+      "amenitiesTitle": "Mugavused",
+      "contactsTitle": "Kontakt"
+    },
+    "workspaces": {
+      "empty": "Selles salongis pole veel vabu töökohti"
+    },
+    "reviews": {
+      "empty": "Arvustusi veel pole"
+    }
+  },
+  "masters": {
+    "experienceYears": "{{count}} a",
+    "title": "Spetsialistid",
+    "subtitle": "Ilutööstuse spetsialistid meie platvormil",
+    "search": {
+      "placeholder": "Otsi nime järgi..."
+    },
+    "filters": {
+      "city": {
+        "all": "Kõik linnad"
+      },
+      "spec": {
+        "all": "Kõik erialad"
+      }
+    },
+    "spec": {
+      "colorist": "Kolorist",
+      "haircuts": "Juukselõikused",
+      "manicure": "Maniküür",
+      "makeup": "Meik",
+      "brows": "Kulmud",
+      "massage": "Massaaž",
+      "cosmetology": "Kosmetoloogia"
+    },
+    "results": {
+      "found": "Leitud:",
+      "count": "spetsialisti",
+      "empty": "Spetsialiste ei leitud. Proovi otsingut muuta."
+    }
+  },
+  "masterDetails": {
+    "backToList": "Tagasi spetsialistide juurde",
+    "notFound": {
+      "title": "Spetsialisti ei leitud"
+    },
+    "meta": {
+      "reviews": "arvustust",
+      "yearsExp": "aastat kogemust"
+    },
+    "actions": {
+      "call": "Helista",
+      "write": "Kirjuta"
+    },
+    "tabs": {
+      "portfolio": "Portfoolio",
+      "reviews": "Arvustused"
+    },
+    "portfolio": {
+      "empty": "Portfoolio on praegu tühi",
+      "itemAlt": "Töö {{index}}"
+    },
+    "reviews": {
+      "empty": "Arvustusi veel pole"
+    }
+  },
+  "catalog": {
+    "title": "Töökohtade kataloog",
+    "subtitle": "Leia oma tööks ideaalne koht",
+    "search": {
+      "placeholder": "Otsi nime järgi..."
+    },
+    "filters": {
+      "button": "Filtrid",
+      "title": "Filtrid",
+      "reset": "Lähtesta",
+      "city": {
+        "label": "Linn",
+        "all": "Kõik linnad"
+      },
+      "district": {
+        "label": "Piirkond",
+        "placeholder": "nt Kesklinn"
+      },
+      "type": {
+        "label": "Töökoha tüüp",
+        "all": "Kõik tüübid"
+      },
+      "rental": {
+        "label": "Rendivorm",
+        "any": "Mis tahes"
+      },
+      "price": {
+        "minLabel": "Hind alates",
+        "maxLabel": "Hind kuni",
+        "minPlaceholder": "0",
+        "maxPlaceholder": ""
+      },
+      "date": {
+        "from": "Kuupäev alates",
+        "to": "Kuupäev kuni"
+      }
+    },
+    "sort": {
+      "newest": "Uuemad ees",
+      "priceAsc": "Hind: kasvavalt",
+      "priceDesc": "Hind: kahanevalt",
+      "rating": "Reitingu järgi"
+    },
+    "results": {
+      "found": "Leitud:",
+      "places": "kohta",
+      "empty": "Tulemusi ei leitud. Proovi filtreid muuta."
+    },
+    "cities": {
+      "moscow": "Moskva",
+      "spb": "Peterburi",
+      "krasnodar": "Krasnodar",
+      "ekb": "Jekaterinburg",
+      "nsk": "Novosibirsk"
+    },
+    "types": {
+      "hairdresser": "Juuksur",
+      "manicure": "Maniküür",
+      "makeup": "Meik",
+      "massage": "Massaaž",
+      "cosmetology": "Kosmetoloogia",
+      "universal": "Universaalne"
+    },
+    "rentals": {
+      "hourly": "Tunnipõhine",
+      "daily": "Päevapõhine",
+      "weekly": "Nädalapõhine",
+      "monthly": "Kuu kaupa"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": {
+        "prefix": "Leia ideaalne",
+        "highlight": "töökoht",
+        "suffix": "oma oskuste jaoks"
+      },
+      "subtitle": "Platvorm töökohtade rentimiseks ilusalongides. Spetsialistid leiavad koha tööks, omanikud leiavad uusi rentnikke."
+    },
+    "search": {
+      "placeholder": "Linn või piirkond",
+      "button": "Otsi"
+    },
+    "stats": {
+      "salons": "Salonge",
+      "masters": "Spetsialiste",
+      "cities": "Linnu"
+    },
+    "how": {
+      "title": "Kuidas see töötab",
+      "subtitle": "Kolm lihtsat sammu sinu töökohani",
+      "steps": {
+        "1": {
+          "title": "Vali töökoht",
+          "desc": "Sirvi töökohtade kataloogi ja vali sobiv"
+        },
+        "2": {
+          "title": "Võta salongiga ühendust",
+          "desc": "Lepi renditingimustes kokku otse omanikuga"
+        },
+        "3": {
+          "title": "Alusta töötamist",
+          "desc": "Tööta mugavates tingimustes"
+        }
+      }
+    },
+    "workspaces": {
+      "title": "Populaarsed kohad",
+      "subtitle": "Parimad rendipakkumised",
+      "all": "Kõik kohad"
+    },
+    "salons": {
+      "title": "Parimad salongid",
+      "subtitle": "Platvormi parimad salongid",
+      "all": "Kõik salongid"
+    },
+    "cta": {
+      "title": "Oled valmis alustama?",
+      "subtitle": "Liitu tuhandete spetsialistide ja salongiomanikega meie platvormil",
+      "primary": "Registreeru",
+      "secondary": "Vaata kataloogi"
+    }
+  },
+  "footer": {
+    "tagline": "Platvorm iluspetsialistidele ja ilusalongidele",
+    "forMasters": {
+      "title": "Spetsialistidele",
+      "findWorkspace": "Leia töökoht",
+      "createProfile": "Loo profiil",
+      "allSalons": "Kõik salongid"
+    },
+    "forOwners": {
+      "title": "Salongiomanikele",
+      "listSalon": "Lisa salong",
+      "findMaster": "Leia spetsialist",
+      "pricing": "Hinnad"
+    },
+    "contacts": {
+      "title": "Kontakt"
+    },
+    "privacy": "Privaatsustingimused",
+    "terms": "Kasutustingimused",
+    "copyright": "© 2026 BeautySpace. Kõik õigused kaitstud."
+  },
+  "auth": {
+    "register_button": "Registreeru",
+    "login_button": "Logi sisse",
+    "logout": "Logi välja",
+    "dashboard": "Töölaud",
+    "profile": "Profiil",
+    "guest": "Külaline",
+    "backToLogin": "Tagasi sisselogimisele",
+    "fields": {
+      "name": {
+        "label": "Nimi",
+        "placeholder": "Sinu nimi"
+      },
+      "email": {
+        "label": "E-post",
+        "placeholder": "your@email.com"
+      },
+      "password": {
+        "label": "Parool",
+        "placeholder": "••••••••",
+        "min8Placeholder": "Vähemalt 8 tähemärki"
+      }
+    },
+    "login": {
+      "title": "Tere tulemast tagasi",
+      "subtitle": "Logi oma kontole sisse",
+      "forgotLink": "Unustasid parooli?",
+      "submit": "Logi sisse",
+      "noAccount": "Pole veel kontot?",
+      "registerLink": "Registreeru",
+      "heroAlt": "Ilusalong",
+      "heroTitle": "Sinu ruum loovuseks",
+      "heroSubtitle": "Rendi töökohti linna parimates ilusalongides",
+      "toast": {
+        "successTitle": "Sisselogimine õnnestus",
+        "errorTitle": "Sisselogimise viga",
+        "errorDesc": "Sisselogimine ebaõnnestus"
+      }
+    },
+    "register": {
+      "title": "Loo konto",
+      "subtitle": "Vali konto tüüp",
+      "submit": "Registreeru",
+      "haveAccount": "Sul juba on konto?",
+      "loginLink": "Logi sisse",
+      "heroAlt": "Ilutööstus",
+      "heroTitle": "Liitu BeautySpace’iga",
+      "heroSubtitle": "Tuhanded spetsialistid ja salongid on juba meiega. Alusta oma teekonda täna!",
+      "toast": {
+        "successTitle": "Konto loodud",
+        "errorTitle": "Registreerimise viga",
+        "errorDesc": "Registreerimine ebaõnnestus"
+      }
+    },
+    "roles": {
+      "master": {
+        "title": "Spetsialist",
+        "subtitle": "Otsin töökohta"
+      },
+      "salon": {
+        "title": "Omanik",
+        "subtitle": "Rendin töökohti välja"
+      }
+    },
+    "forgot": {
+      "title": "Parooli taastamine",
+      "subtitle": "Sisesta e-post ja saadame parooli lähtestamise lingi",
+      "submit": "Saada link",
+      "success": {
+        "title": "E-kiri saadetud",
+        "sentTo": "Saatsime parooli taastamise lingi aadressile",
+        "devHint": "Lokaalse arenduse jaoks (ilma e-kirjata) ava see link:"
+      },
+      "toast": {
+        "doneTitle": "Valmis",
+        "doneDescFallback": "Kui e-post eksisteerib, saadeti link",
+        "errorDesc": "E-kirja saatmine ebaõnnestus"
+      }
+    },
+    "reset": {
+      "title": "Parooli lähtestamine",
+      "subtitle": "Sisesta oma konto jaoks uus parool",
+      "fields": {
+        "newPassword": "Uus parool",
+        "repeatPassword": "Korda parooli"
+      },
+      "submit": "Salvesta parool",
+      "success": {
+        "title": "Parool uuendatud",
+        "subtitle": "Nüüd saad sisse logida uue parooliga.",
+        "toLogin": "Mine sisselogimisele"
+      },
+      "errors": {
+        "missingToken": "Lingist puudub lähtestamise token",
+        "min6": "Parool peab olema vähemalt 6 tähemärki",
+        "notMatch": "Paroolid ei kattu"
+      },
+      "toast": {
+        "doneTitle": "Valmis",
+        "doneDesc": "Parool uuendatud",
+        "errorDesc": "Parooli uuendamine ebaõnnestus"
+      }
+    }
+  },
+  "lang": {
+    "ru": "RU",
+    "en": "EN",
+    "et": "ET"
+  },
+  "seo": {
+    "home": {
+      "title": "BeautySpace — töökohtade rent",
+      "description": "Platvorm ilutöökohtade rentimiseks meistritele ja salongidele."
+    },
+    "catalog": {
+      "title": "Kataloog — BeautySpace",
+      "description": "Töökohtade otsing ja filtrid."
+    },
+    "salons": {
+      "title": "Salongid — BeautySpace",
+      "description": "Ilusalongide kataloog."
+    },
+    "masters": {
+      "title": "Meistrid — BeautySpace",
+      "description": "Ilumeistrite kataloog."
+    },
+    "login": {
+      "title": "Logi sisse — BeautySpace",
+      "description": "Logi oma kontole sisse."
+    },
+    "register": {
+      "title": "Registreeru — BeautySpace",
+      "description": "Loo uus konto."
+    }
+  },
+  "common": {
+    "reviewsCount": "{{count}} arvustust",
+    "error": "Viga",
+    "loading": "Laadimine...",
+    "uploading": "Üleslaadimine...",
+    "delete": "Kustuta",
+    "deleted": "Kustutatud",
+    "saving": "Salvestamine...",
+    "save": "Salvesta",
+    "cancel": "Tühista",
+    "add": "Lisa",
+    "edit": "Muuda",
+    "created": "Loodud",
+    "updated": "Uuendatud",
+    "saved": "Salvestatud",
+    "upload": "Laadi üles",
+    "noUserData": "Kasutaja andmed puuduvad",
+    "sending": "Saadan...",
+    "loadError": "Laadimise viga",
+    "back": "Tagasi",
+    "user": "Kasutaja"
+  },
+  "workspace": {
+    "availability": {
+      "free": "Vaba",
+      "busy": "Hõivatud"
+    },
+    "cta": {
+      "book": "Vaata"
+    },
+    "types": {
+      "hairdresser": "Juuksur",
+      "manicure": "Maniküür",
+      "makeup": "Meik",
+      "massage": "Massaaž",
+      "cosmetology": "Kosmetoloogia",
+      "universal": "Universaalne"
+    },
+    "rentalTypes": {
+      "hourly": "Tunnipõhine",
+      "daily": "Päevapõhine",
+      "weekly": "Nädalapõhine",
+      "monthly": "Kuu"
+    },
+    "priceUnits": {
+      "hour": "/tund",
+      "day": "/päev",
+      "week": "/nädal",
+      "month": "/kuu"
+    },
+    "gallery": {
+      "title": "Galerii",
+      "savingOrder": "Salvestan järjekorda...",
+      "uploadCta": "Laadi fotod üles",
+      "hint": "Lohista kaarte, et muuta järjekorda. Esimene foto on kaanepilt.",
+      "cover": "Kaanepilt",
+      "makeCover": "Kaanepilt",
+      "empty": "Fotosid pole veel. Laadi üles esimesed tööd.",
+      "toasts": {
+        "orderSaved": "Järjekord salvestatud",
+        "photosUploaded": "Fotod üles laaditud"
+      }
+    },
+    "errors": {
+      "loadFailed": "Galerii laadimine ebaõnnestus",
+      "orderSaveFailed": "Järjekorra salvestamine ebaõnnestus",
+      "uploadTitle": "Üleslaadimise viga",
+      "uploadFailed": "Fotode üleslaadimine ebaõnnestus",
+      "deleteFailed": "Kustutamine ebaõnnestus"
+    },
+    "roles": {
+      "salonOwner": "Salongi omanik",
+      "master": "Meister",
+      "admin": "Administraator",
+      "fallback": {
+        "master": "Meister",
+        "salon": "Salong"
+      }
+    },
+    "dashboard": {
+      "actions": {
+        "toggleSidebar": "Ahenda/laienda menüü"
+      },
+      "user": {
+        "fallbackName": "Kasutaja"
+      },
+      "nav": {
+        "dashboard": "Töölaud",
+        "profile": "Profiil",
+        "reviews": "Arvustused",
+        "salonProfile": "Salongi profiil",
+        "workspaces": "Töökohad",
+        "users": "Kasutajad",
+        "salons": "Salongid",
+        "masters": "Meistrid",
+        "moderation": "Modereerimine"
+      }
+    },
+    "footer": {
+      "tagline": "Platvorm töökohtade rentimiseks ilusalongides. Leia oma ideaalne loomeruum.",
+      "forMasters": {
+        "title": "Meistritele",
+        "findWorkspace": "Leia töökoht",
+        "createProfile": "Loo profiil",
+        "allSalons": "Kõik salongid"
+      },
+      "forOwners": {
+        "title": "Omanikele",
+        "listSalon": "Lisa salong",
+        "findMaster": "Leia meister",
+        "pricing": "Hinnad"
+      },
+      "contacts": {
+        "title": "Kontakt"
+      },
+      "copyright": "© 2024 BeautySpace. Kõik õigused kaitstud.",
+      "privacy": "Privaatsuspoliitika",
+      "terms": "Kasutustingimused"
+    },
+    "workspaces": {
+      "title": "Töökohad",
+      "empty": "Töökohti pole veel. Vajuta “Lisa”.",
+      "status": {
+        "active": "aktiivne",
+        "hidden": "peidetud"
+      },
+      "meta": {
+        "pricePerHour": "{{price}} {{currency}}/tund",
+        "priceNotSet": "Hind puudub",
+        "seats": "kohti: {{count}}",
+        "amenities": "Mugavused"
+      },
+      "dialog": {
+        "createTitle": "Uus töökoht",
+        "editTitle": "Muuda töökohta"
+      },
+      "form": {
+        "title": "Pealkiri",
+        "description": "Kirjeldus",
+        "pricePerHour": "Hind tunnis",
+        "currency": "Valuuta",
+        "seats": "Kohtade arv",
+        "status": "Staatus",
+        "amenities": "Mugavused (komadega)",
+        "amenitiesPlaceholder": "WiFi, Parking, Kitchen..."
+      },
+      "errors": {
+        "loadFailed": "Töökohtade laadimine ebaõnnestus",
+        "saveFailed": "Salvestamine ebaõnnestus",
+        "deleteFailed": "Kustutamine ebaõnnestus",
+        "titleRequired": "Sisesta pealkiri"
+      },
+      "masterDashboard": {
+        "title": "Töölaud",
+        "welcome": "Tere tulemast, {{name}}!",
+        "welcomeNoName": "Tere tulemast!",
+        "cards": {
+          "avgRating": "Keskmine hinnang",
+          "reviews": "Arvustusi"
+        },
+        "latestActions": {
+          "title": "Viimased tegevused",
+          "placeholder": "Tegevus kuvatakse siin"
+        },
+        "errors": {
+          "loadFailed": "Andmete laadimine ebaõnnestus"
+        }
+      },
+      "masterProfile": {
+        "title": "Meistri profiil",
+        "subtitle": "Täida info — see on klientidele nähtav",
+        "sections": {
+          "basic": "Põhiandmed",
+          "contacts": "Kontakt ja kirjeldus"
+        },
+        "form": {
+          "displayName": "Nimi (display name)",
+          "avatar": "Profiilipilt",
+          "avatarAlt": "avatar",
+          "avatarHint": "JPG/PNG/WEBP, kuni 2MB",
+          "phone": "Telefon",
+          "city": "Linn",
+          "experienceYears": "Töökogemus (aastat)",
+          "experiencePlaceholder": "Näiteks: 5",
+          "specialties": "Spetsialiseerumised",
+          "specialtiesPlaceholder": "nt: küüned, kulmud, meik...",
+          "specialtiesHint": "Võid loetleda komadega — need kuvatakse meistri kaardil.",
+          "about": "Minust",
+          "instagram": "Instagram (link või kasutajanimi)",
+          "instagramPlaceholder": "nt: https://instagram.com/username või @username",
+          "facebook": "Facebook (link või kasutajanimi)",
+          "facebookPlaceholder": "nt: https://www.facebook.com/username või @username"
+        },
+        "toasts": {
+          "avatarUploaded": "Profiilipilt üles laaditud"
+        },
+        "errors": {
+          "loadFailed": "Profiili laadimine ebaõnnestus",
+          "saveFailed": "Salvestamine ebaõnnestus",
+          "avatarUploadTitle": "Üleslaadimise viga",
+          "avatarUploadFailed": "Profiilipildi üleslaadimine ebaõnnestus"
+        }
+      },
+      "masterReviews": {
+        "title": "Meistri arvustused",
+        "errors": {
+          "loadFailed": "Meistri profiili laadimine ebaõnnestus"
+        },
+        "summaryAvg": "Keskmine hinnang",
+        "leaveTitleSalon": "Jäta arvustus salongile",
+        "leaveTitleMaster": "Jäta arvustus meistrile",
+        "chooseSalon": "Vali salong",
+        "chooseMaster": "Vali meister",
+        "placeholderSalon": "Otsi salongi...",
+        "placeholderMaster": "Otsi meistrit...",
+        "searchPlaceholder": "Sisesta nimi...",
+        "hintTypeToSearch": "Alusta trükkimist — kuvatakse variandid.",
+        "ratingLabel": "Hinne",
+        "commentLabel": "Kommentaar",
+        "commentPlaceholder": "Kirjuta arvustus (valikuline)",
+        "submit": "Saada",
+        "submitting": "Saatmine...",
+        "restrictions": "Piirangud: ei saa jätta arvustust iseendale ja ainult 1 arvustus meistri↔salongi paari kohta.",
+        "listTitle": "Arvustused",
+        "loading": "Laadimine…",
+        "empty": "Arvustusi veel pole.",
+        "from": "Kellelt",
+        "failedLoadTitle": "Arvustuste laadimine ebaõnnestus",
+        "failedLoadDesc": "Arvustuste laadimise viga",
+        "pickRecipient": "Vali saaja",
+        "selfReviewForbidden": "Endale ei saa arvustust jätta",
+        "sent": "Arvustus saadetud",
+        "sendFailedTitle": "Arvustuse saatmine ebaõnnestus",
+        "comboSearchFailed": "Otsing ebaõnnestus",
+        "comboSearching": "Otsing...",
+        "comboEmpty": "Midagi ei leitud"
+      },
+      "salonDashboard": {
+        "title": "Salongi töölaud",
+        "subtitle": "Halda oma salongi",
+        "cards": {
+          "workspaces": "Töökohad",
+          "activeWorkspaces": "Aktiivsed töökohad",
+          "avgRating": "Keskmine hinnang",
+          "reviews": "Arvustused"
+        },
+        "activity": {
+          "title": "Viimased tegevused",
+          "placeholder": "Tegevus kuvatakse siin"
+        },
+        "errors": {
+          "loadFailed": "Salongi andmete laadimine ebaõnnestus"
+        }
+      },
+      "salonProfile": {
+        "title": "Salongi profiil",
+        "subtitle": "Täida andmed — neid kuvatakse salongi lehel",
+        "sections": {
+          "main": "Põhiandmed",
+          "data": "Salongi andmed"
+        },
+        "fields": {
+          "displayName": {
+            "label": "Nimi (display name)",
+            "placeholder": "nt Beauty Studio Luxe"
+          },
+          "avatar": {
+            "label": "Avatar",
+            "hint": "JPG/PNG/WEBP, kuni 2MB"
+          },
+          "salonName": {
+            "label": "Salongi nimi",
+            "placeholder": "nt Beauty Studio Luxe"
+          },
+          "phone": {
+            "label": "Telefon",
+            "placeholder": "+372 ..."
+          },
+          "website": {
+            "label": "Veebisait",
+            "placeholder": "https://..."
+          },
+          "city": {
+            "label": "Linn",
+            "placeholder": "Tallinn"
+          },
+          "address": {
+            "label": "Aadress",
+            "placeholder": "Tänav, maja jne."
+          },
+          "description": {
+            "label": "Kirjeldus",
+            "placeholder": "Lühidalt salongist, graafik, tingimused jne."
+          },
+          "rentalTerms": {
+            "label": "Renditingimused",
+            "placeholder": "nt tunnitasu/kuutasu, tühistamise reeglid, deposiit, 24/7 ligipääs jne."
+          },
+          "inventory": {
+            "label": "Inventar, mida saad meistrile pakkuda",
+            "placeholder": "nt Föön / Lamp / Sterilisaator",
+            "add": "Lisa",
+            "empty": "Praegu tühi. Lisa mõned punktid.",
+            "removeAria": "Eemalda {{item}}"
+          }
+        },
+        "toasts": {
+          "avatarUploaded": "Avatar üles laaditud"
+        },
+        "errors": {
+          "loadFailed": "Salongi profiili laadimine ebaõnnestus",
+          "saveTitle": "Salvestamise viga",
+          "saveFailed": "Salongi profiili salvestamine ebaõnnestus",
+          "uploadTitle": "Üleslaadimise viga",
+          "uploadFailed": "Avatari üleslaadimine ebaõnnestus"
+        }
+      },
+      "salonReviews": {
+        "title": "Salongi arvustused",
+        "errors": {
+          "loadFailed": "Salongi profiili laadimine ebaõnnestus"
+        },
+        "summaryAvg": "Keskmine hinnang",
+        "leaveTitleSalon": "Jäta arvustus salongile",
+        "leaveTitleMaster": "Jäta arvustus meistrile",
+        "chooseSalon": "Vali salong",
+        "chooseMaster": "Vali meister",
+        "placeholderSalon": "Otsi salongi...",
+        "placeholderMaster": "Otsi meistrit...",
+        "searchPlaceholder": "Sisesta nimi...",
+        "hintTypeToSearch": "Alusta trükkimist — kuvatakse variandid.",
+        "ratingLabel": "Hinne",
+        "commentLabel": "Kommentaar",
+        "commentPlaceholder": "Kirjuta arvustus (valikuline)",
+        "submit": "Saada",
+        "submitting": "Saatmine...",
+        "restrictions": "Piirangud: ei saa jätta arvustust iseendale ja ainult 1 arvustus meistri↔salongi paari kohta.",
+        "listTitle": "Arvustused",
+        "loading": "Laadimine…",
+        "empty": "Arvustusi veel pole.",
+        "from": "Kellelt",
+        "failedLoadTitle": "Arvustuste laadimine ebaõnnestus",
+        "failedLoadDesc": "Arvustuste laadimise viga",
+        "pickRecipient": "Vali saaja",
+        "selfReviewForbidden": "Endale ei saa arvustust jätta",
+        "sent": "Arvustus saadetud",
+        "sendFailedTitle": "Arvustuse saatmine ebaõnnestus",
+        "comboSearchFailed": "Otsing ebaõnnestus",
+        "comboSearching": "Otsing...",
+        "comboEmpty": "Midagi ei leitud"
+      },
+      "salonWorkspaces": {
+        "title": "Töökohad",
+        "subtitle": "Lisa ja muuda renditavaid töökohti",
+        "add": "Lisa",
+        "list": {
+          "title": "Nimekiri",
+          "empty": "Töökohti pole veel. Vajuta “Lisa”."
+        },
+        "item": {
+          "currency": "valuuta",
+          "seats": "kohad",
+          "active": "aktiivne",
+          "hidden": "peidetud",
+          "amenities": "Mugavused"
+        },
+        "actions": {
+          "edit": "Muuda",
+          "delete": "Kustuta"
+        },
+        "dialog": {
+          "createTitle": "Uus töökoht",
+          "editTitle": "Muuda töökohta"
+        },
+        "form": {
+          "title": "Pealkiri",
+          "description": "Kirjeldus",
+          "rentTypes": "Renditüübid",
+          "loadingRates": "Hindade laadimine...",
+          "pricePlaceholder": "Hind",
+          "currency": "Valuuta",
+          "seats": "Kohtade arv",
+          "status": "Staatus",
+          "statusActive": "Aktiivne",
+          "statusHidden": "Peidetud",
+          "amenities": "Mugavused (komadega)",
+          "amenitiesPlaceholder": "WiFi, Parking, Kitchen..."
+        },
+        "errors": {
+          "loadFailed": "Töökohtade laadimine ebaõnnestus",
+          "loadRatesFailed": "Hindade laadimine ebaõnnestus",
+          "saveFailed": "Salvestamine ebaõnnestus",
+          "deleteFailed": "Kustutamine ebaõnnestus",
+          "needTitle": "Sisesta pealkiri",
+          "needRateType": {
+            "title": "Vali vähemalt üks renditüüp",
+            "desc": "Näiteks: Tunnipõhine või Vahetus"
+          },
+          "badPrice": {
+            "title": "Vigane hind",
+            "desc": "Kontrolli hinda: {{rate}}"
+          }
+        }
+      },
+      "workspaceRates": {
+        "hourly": "Tunnipõhine",
+        "shift": "Vahetus",
+        "short_term": "Lühiajaline",
+        "long_term": "Pikaajaline"
+      }
+    },
+    "admin": {
+      "common": {
+        "userName": "Administraator",
+        "status": {
+          "active": "aktiivne",
+          "blocked": "blokeeritud",
+          "hidden": "peidetud"
+        },
+        "roles": {
+          "master": "Meister",
+          "salon": "Salong",
+          "admin": "Admin"
+        }
+      },
+      "dashboard": {
+        "userName": "Administraator",
+        "title": "Admini paneel",
+        "subtitle": "Platvormi haldus",
+        "errors": {
+          "loadStats": "Statistika laadimine ebaõnnestus"
+        },
+        "cards": {
+          "usersTotal": "Kasutajaid kokku",
+          "salonsTotal": "Salongid",
+          "mastersTotal": "Meistrid",
+          "pendingModeration": "Modereerimisel"
+        },
+        "activeUsers": {
+          "title": "Aktiivsed kasutajad",
+          "new": "Uued: {{n7}} 7 päeva jooksul · {{n30}} 30 päeva jooksul"
+        },
+        "workspaces": {
+          "title": "Kuulutused",
+          "active": "Aktiivsed: {{active}}"
+        }
+      },
+      "masters": {
+        "title": "Meistrid",
+        "subtitle": "Meistrite kontode nimekiri",
+        "errors": {
+          "load": "Meistreid ei õnnestunud laadida",
+          "update": "Meistri uuendamine ebaõnnestus"
+        },
+        "toasts": {
+          "activated": "Meister aktiveeritud",
+          "blocked": "Meister blokeeritud"
+        },
+        "search": {
+          "title": "Otsing",
+          "placeholder": "Otsi e-posti või nime järgi",
+          "refresh": "Värskenda"
+        },
+        "found": "Leitud: {{count}}",
+        "table": {
+          "id": "ID",
+          "name": "Nimi",
+          "email": "E-post",
+          "city": "Linn",
+          "status": "Staatus",
+          "actions": "Tegevused"
+        },
+        "actions": {
+          "block": "Blokeeri",
+          "activate": "Aktiveeri"
+        }
+      },
+      "salons": {
+        "title": "Salongid",
+        "subtitle": "Salongide kontode nimekiri",
+        "errors": {
+          "load": "Salonge ei õnnestunud laadida",
+          "update": "Salongi uuendamine ebaõnnestus"
+        },
+        "toasts": {
+          "activated": "Salong aktiveeritud",
+          "blocked": "Salong blokeeritud"
+        },
+        "search": {
+          "title": "Otsing",
+          "placeholder": "Otsi e-posti või nime järgi",
+          "refresh": "Värskenda"
+        },
+        "found": "Leitud: {{count}}",
+        "table": {
+          "id": "ID",
+          "salon": "Salong",
+          "email": "E-post",
+          "city": "Linn",
+          "status": "Staatus",
+          "actions": "Tegevused"
+        },
+        "actions": {
+          "block": "Blokeeri",
+          "activate": "Aktiveeri"
+        }
+      },
+      "users": {
+        "title": "Kasutajad",
+        "subtitle": "Kontode haldus: rollid ja ligipääs",
+        "errors": {
+          "load": "Kasutajaid ei õnnestunud laadida",
+          "update": "Kasutaja uuendamine ebaõnnestus",
+          "updateRole": "Rolli uuendamine ebaõnnestus"
+        },
+        "toasts": {
+          "activated": "Kasutaja aktiveeritud",
+          "blocked": "Kasutaja blokeeritud",
+          "roleChanged": "Roll muudetud: „{{role}}“"
+        },
+        "filters": {
+          "title": "Filtrid",
+          "searchPlaceholder": "Otsi e-posti või nime järgi",
+          "rolePlaceholder": "Roll",
+          "statusPlaceholder": "Staatus",
+          "roles": {
+            "all": "Kõik rollid"
+          },
+          "status": {
+            "all": "Kõik"
+          }
+        },
+        "found": "Leitud: {{count}}",
+        "table": {
+          "id": "ID",
+          "email": "E-post",
+          "role": "Roll",
+          "status": "Staatus",
+          "profile": "Profiil (lühidalt)",
+          "actions": "Tegevused"
+        },
+        "actions": {
+          "block": "Blokeeri",
+          "activate": "Aktiveeri"
+        },
+        "profile": {
+          "masterCity": "📍 {{city}}",
+          "masterPhone": " · ☎️ {{phone}}",
+          "salonCity": " · 📍 {{city}}"
+        }
+      },
+      "moderation": {
+        "title": "Modereerimine ja kontroll",
+        "subtitle": "Arvustused, kuulutused ja andmete kvaliteet",
+        "tabs": {
+          "reviews": "Arvustused",
+          "workspaces": "Kuulutused",
+          "quality": "Kvaliteet"
+        },
+        "common": {
+          "refresh": "Värskenda"
+        },
+        "errors": {
+          "loadReviews": "Arvustusi ei õnnestunud laadida",
+          "loadWorkspaces": "Kuulutusi ei õnnestunud laadida",
+          "loadQuality": "Aruande laadimine ebaõnnestus",
+          "actionFailed": "Tegevus ebaõnnestus",
+          "updateWorkspace": "Kuulutuse uuendamine ebaõnnestus"
+        },
+        "toasts": {
+          "reviewApproved": "Arvustus kinnitatud",
+          "reviewRejected": "Arvustus tagasi lükatud",
+          "workspaceEnabled": "Kuulutus aktiveeritud",
+          "workspaceHidden": "Kuulutus peidetud"
+        },
+        "table": {
+          "id": "ID",
+          "actions": "Tegevused"
+        },
+        "actions": {
+          "approve": "Kinnita",
+          "reject": "Lükka tagasi",
+          "hide": "Peida",
+          "show": "Näita"
+        },
+        "reviews": {
+          "title": "Modereerimist ootavad arvustused",
+          "pending": "Ootel: {{count}}",
+          "table": {
+            "author": "Autor",
+            "target": "Kellele",
+            "rating": "Hinne",
+            "comment": "Kommentaar"
+          }
+        },
+        "workspaces": {
+          "title": "Kuulutused (töökohad)",
+          "searchPlaceholder": "Otsi nime / kirjelduse / salongi järgi",
+          "found": "Leitud: {{count}}",
+          "table": {
+            "salon": "Salong",
+            "city": "Linn",
+            "title": "Pealkiri",
+            "status": "Staatus"
+          }
+        },
+        "quality": {
+          "title": "Andmete korrektsus",
+          "subtitle": "Profiilide ja kuulutuste täitmise automaatkontroll (viimased 200 kirjet)",
+          "cards": {
+            "mastersIncomplete": "Puuduliku infoga meistrid",
+            "salonsIncomplete": "Puuduliku infoga salongid",
+            "workspacesIncomplete": "Puuduliku infoga kuulutused"
+          },
+          "topProblemsTitle": "Peamised probleemid (näide)",
+          "topProblemsHint": "Ava kasutaja või kuulutuse kaart ja palu vajalikud väljad täita",
+          "table": {
+            "type": "Tüüp",
+            "name": "E-post / Pealkiri",
+            "issues": "Probleemid"
+          },
+          "types": {
+            "master": "meister",
+            "salon": "salong",
+            "workspace": "töökoht"
+          }
+        }
+      }
+    }
+  },
+  "workspaceDetails": {
+    "backToSalon": "Tagasi salongi",
+    "notFound": {
+      "title": "Töökoht ei leitud",
+      "back": "Tagasi"
+    },
+    "sections": {
+      "about": "Kirjeldus",
+      "amenities": "Mugavused"
+    },
+    "salonCard": {
+      "title": "Salong",
+      "openSalon": "Ava salong"
+    }
+  }
+}

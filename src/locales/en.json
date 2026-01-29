@@ -1,0 +1,1039 @@
+{
+  "app": {
+    "name": "BeautySpace"
+  },
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "salons": "Salons",
+    "masters": "Masters"
+  },
+  "salons": {
+    "placesCount": "{{count}} places",
+    "title": "Beauty salons",
+    "subtitle": "Choose a salon to rent a workspace",
+    "search": {
+      "placeholder": "Search by name..."
+    },
+    "filters": {
+      "city": {
+        "all": "All cities"
+      }
+    },
+    "results": {
+      "found": "Found:",
+      "count": "salons",
+      "empty": "No salons found. Try adjusting your search."
+    }
+  },
+  "salonDetails": {
+    "backToList": "Back to salons",
+    "notFound": {
+      "title": "Salon not found",
+      "back": "Back to list"
+    },
+    "meta": {
+      "reviews": "reviews",
+      "workspaces": "workspaces"
+    },
+    "actions": {
+      "call": "Call",
+      "write": "Message"
+    },
+    "tabs": {
+      "about": "About",
+      "workspaces": "Workspaces",
+      "reviews": "Reviews"
+    },
+    "about": {
+      "descriptionTitle": "Description",
+      "amenitiesTitle": "Amenities",
+      "contactsTitle": "Contacts"
+    },
+    "workspaces": {
+      "empty": "No available workspaces in this salon yet"
+    },
+    "reviews": {
+      "empty": "No reviews yet"
+    }
+  },
+  "masters": {
+    "experienceYears": "{{count}} yrs",
+    "title": "Professionals",
+    "subtitle": "Beauty industry professionals on our platform",
+    "search": {
+      "placeholder": "Search by name..."
+    },
+    "filters": {
+      "city": {
+        "all": "All cities"
+      },
+      "spec": {
+        "all": "All specializations"
+      }
+    },
+    "spec": {
+      "colorist": "Colorist",
+      "haircuts": "Haircuts",
+      "manicure": "Manicure",
+      "makeup": "Makeup",
+      "brows": "Brows",
+      "massage": "Massage",
+      "cosmetology": "Cosmetology"
+    },
+    "results": {
+      "found": "Found:",
+      "count": "professionals",
+      "empty": "No professionals found. Try adjusting your search."
+    }
+  },
+  "masterDetails": {
+    "backToList": "Back to professionals",
+    "notFound": {
+      "title": "Professional not found"
+    },
+    "meta": {
+      "reviews": "reviews",
+      "yearsExp": "years of experience"
+    },
+    "actions": {
+      "call": "Call",
+      "write": "Message"
+    },
+    "tabs": {
+      "portfolio": "Portfolio",
+      "reviews": "Reviews"
+    },
+    "portfolio": {
+      "empty": "Portfolio is empty for now",
+      "itemAlt": "Work {{index}}"
+    },
+    "reviews": {
+      "empty": "No reviews yet"
+    }
+  },
+  "catalog": {
+    "title": "Workspace catalog",
+    "subtitle": "Find the perfect place for your work",
+    "search": {
+      "placeholder": "Search by name..."
+    },
+    "filters": {
+      "button": "Filters",
+      "title": "Filters",
+      "reset": "Reset",
+      "city": {
+        "label": "City",
+        "all": "All cities"
+      },
+      "district": {
+        "label": "District",
+        "placeholder": "e.g. Downtown"
+      },
+      "type": {
+        "label": "Workspace type",
+        "all": "All types"
+      },
+      "rental": {
+        "label": "Rental format",
+        "any": "Any format"
+      },
+      "price": {
+        "minLabel": "Price from",
+        "maxLabel": "Price to",
+        "minPlaceholder": "0",
+        "maxPlaceholder": ""
+      },
+      "date": {
+        "from": "Date from",
+        "to": "Date to"
+      }
+    },
+    "sort": {
+      "newest": "Newest first",
+      "priceAsc": "Price: low to high",
+      "priceDesc": "Price: high to low",
+      "rating": "By rating"
+    },
+    "results": {
+      "found": "Found:",
+      "places": "places",
+      "empty": "No results found. Try adjusting your filters."
+    },
+    "cities": {
+      "moscow": "Moscow",
+      "spb": "Saint Petersburg",
+      "krasnodar": "Krasnodar",
+      "ekb": "Yekaterinburg",
+      "nsk": "Novosibirsk"
+    },
+    "types": {
+      "hairdresser": "Hairdresser",
+      "manicure": "Manicure",
+      "makeup": "Makeup",
+      "massage": "Massage",
+      "cosmetology": "Cosmetology",
+      "universal": "Universal"
+    },
+    "rentals": {
+      "hourly": "Hourly",
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "monthly": "Monthly"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": {
+        "prefix": "Find the perfect",
+        "highlight": "workspace",
+        "suffix": "for your craft"
+      },
+      "subtitle": "A platform for renting workstations in beauty salons. Professionals find a place to work, owners find new renters."
+    },
+    "search": {
+      "placeholder": "City or district",
+      "button": "Search"
+    },
+    "stats": {
+      "salons": "Salons",
+      "masters": "Professionals",
+      "cities": "Cities"
+    },
+    "how": {
+      "title": "How it works",
+      "subtitle": "Three simple steps to your workspace",
+      "steps": {
+        "1": {
+          "title": "Choose a place",
+          "desc": "Browse workspaces and pick the one that fits you"
+        },
+        "2": {
+          "title": "Contact the salon",
+          "desc": "Agree on rental terms directly with the owner"
+        },
+        "3": {
+          "title": "Start working",
+          "desc": "Work comfortably in a professional environment"
+        }
+      }
+    },
+    "workspaces": {
+      "title": "Popular workspaces",
+      "subtitle": "Best rental offers",
+      "all": "All workspaces"
+    },
+    "salons": {
+      "title": "Top salons",
+      "subtitle": "Best salons on the platform",
+      "all": "All salons"
+    },
+    "cta": {
+      "title": "Ready to start?",
+      "subtitle": "Join thousands of professionals and salon owners on our platform",
+      "primary": "Sign up",
+      "secondary": "Browse catalog"
+    }
+  },
+  "footer": {
+    "tagline": "A platform for beauty professionals and salons",
+    "forMasters": {
+      "title": "For professionals",
+      "findWorkspace": "Find a workspace",
+      "createProfile": "Create a profile",
+      "allSalons": "All salons"
+    },
+    "forOwners": {
+      "title": "For salon owners",
+      "listSalon": "List your salon",
+      "findMaster": "Find a professional",
+      "pricing": "Pricing"
+    },
+    "contacts": {
+      "title": "Contact"
+    },
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2026 BeautySpace. All rights reserved."
+  },
+  "auth": {
+    "register_button": "Register",
+    "login_button": "Login",
+    "logout": "Logout",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "guest": "Guest",
+    "backToLogin": "Back to login",
+    "fields": {
+      "name": {
+        "label": "Name",
+        "placeholder": "Your name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "your@email.com"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "••••••••",
+        "min8Placeholder": "At least 8 characters"
+      }
+    },
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Sign in to your account",
+      "forgotLink": "Forgot password?",
+      "submit": "Sign in",
+      "noAccount": "Don’t have an account?",
+      "registerLink": "Sign up",
+      "heroAlt": "Beauty salon",
+      "heroTitle": "Your space for creativity",
+      "heroSubtitle": "Rent workstations in the best beauty salons in your city",
+      "toast": {
+        "successTitle": "Signed in successfully",
+        "errorTitle": "Sign-in error",
+        "errorDesc": "Failed to sign in"
+      }
+    },
+    "register": {
+      "title": "Create an account",
+      "subtitle": "Choose your account type",
+      "submit": "Sign up",
+      "haveAccount": "Already have an account?",
+      "loginLink": "Sign in",
+      "heroAlt": "Beauty industry",
+      "heroTitle": "Join BeautySpace",
+      "heroSubtitle": "Thousands of professionals and salons are already with us. Start your journey today!",
+      "toast": {
+        "successTitle": "Account created",
+        "errorTitle": "Registration error",
+        "errorDesc": "Failed to register"
+      }
+    },
+    "roles": {
+      "master": {
+        "title": "Professional",
+        "subtitle": "Looking for a workstation"
+      },
+      "salon": {
+        "title": "Owner",
+        "subtitle": "Renting out workstations"
+      }
+    },
+    "forgot": {
+      "title": "Password recovery",
+      "subtitle": "Enter your email and we’ll send you a reset link",
+      "submit": "Send reset link",
+      "success": {
+        "title": "Email sent",
+        "sentTo": "We sent a password recovery link to",
+        "devHint": "For local development (without email), open this link:"
+      },
+      "toast": {
+        "doneTitle": "Done",
+        "doneDescFallback": "If the email exists, the link has been sent",
+        "errorDesc": "Failed to send email"
+      }
+    },
+    "reset": {
+      "title": "Reset password",
+      "subtitle": "Enter a new password for your account",
+      "fields": {
+        "newPassword": "New password",
+        "repeatPassword": "Repeat password"
+      },
+      "submit": "Save password",
+      "success": {
+        "title": "Password updated",
+        "subtitle": "You can now sign in with your new password.",
+        "toLogin": "Go to login"
+      },
+      "errors": {
+        "missingToken": "Reset token is missing in the link",
+        "min6": "Password must be at least 6 characters",
+        "notMatch": "Passwords do not match"
+      },
+      "toast": {
+        "doneTitle": "Done",
+        "doneDesc": "Password updated",
+        "errorDesc": "Failed to update password"
+      }
+    }
+  },
+  "lang": {
+    "ru": "RU",
+    "en": "EN",
+    "et": "ET"
+  },
+  "seo": {
+    "home": {
+      "title": "BeautySpace — workspace rentals",
+      "description": "A platform for renting beauty workspaces for masters and salons."
+    },
+    "catalog": {
+      "title": "Catalog — BeautySpace",
+      "description": "Search and filters for workspaces."
+    },
+    "salons": {
+      "title": "Salons — BeautySpace",
+      "description": "Beauty salons directory."
+    },
+    "masters": {
+      "title": "Masters — BeautySpace",
+      "description": "Beauty masters directory."
+    },
+    "login": {
+      "title": "Login — BeautySpace",
+      "description": "Sign in to your account."
+    },
+    "register": {
+      "title": "Register — BeautySpace",
+      "description": "Create a new account."
+    }
+  },
+  "common": {
+    "reviewsCount": "{{count}} reviews",
+    "error": "Error",
+    "loading": "Loading...",
+    "uploading": "Uploading...",
+    "delete": "Delete",
+    "deleted": "Deleted",
+    "saving": "Saving...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "add": "Add",
+    "edit": "Edit",
+    "created": "Created",
+    "updated": "Updated",
+    "saved": "Saved",
+    "upload": "Upload",
+    "noUserData": "No user data",
+    "sending": "Sending...",
+    "loadError": "Loading error",
+    "back": "Back",
+    "user": "User"
+  },
+  "workspace": {
+    "availability": {
+      "free": "Available",
+      "busy": "Occupied"
+    },
+    "cta": {
+      "book": "View"
+    },
+    "types": {
+      "hairdresser": "Hairdresser",
+      "manicure": "Manicure",
+      "makeup": "Makeup",
+      "massage": "Massage",
+      "cosmetology": "Cosmetology",
+      "universal": "Universal"
+    },
+    "rentalTypes": {
+      "hourly": "Hourly",
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "monthly": "Monthly"
+    },
+    "priceUnits": {
+      "hour": "/hour",
+      "day": "/day",
+      "week": "/week",
+      "month": "/month"
+    },
+    "gallery": {
+      "title": "Gallery",
+      "savingOrder": "Saving order...",
+      "uploadCta": "Upload photos",
+      "hint": "Drag cards to change the order. The first photo is the cover.",
+      "cover": "Cover",
+      "makeCover": "Cover",
+      "empty": "No photos yet. Upload your first works.",
+      "toasts": {
+        "orderSaved": "Order saved",
+        "photosUploaded": "Photos uploaded"
+      }
+    },
+    "errors": {
+      "loadFailed": "Failed to load gallery",
+      "orderSaveFailed": "Failed to save order",
+      "uploadTitle": "Upload error",
+      "uploadFailed": "Failed to upload photos",
+      "deleteFailed": "Failed to delete"
+    },
+    "roles": {
+      "salonOwner": "Salon owner",
+      "master": "Master",
+      "admin": "Administrator",
+      "fallback": {
+        "master": "Master",
+        "salon": "Salon"
+      }
+    },
+    "dashboard": {
+      "actions": {
+        "toggleSidebar": "Collapse/expand menu"
+      },
+      "user": {
+        "fallbackName": "User"
+      },
+      "nav": {
+        "dashboard": "Dashboard",
+        "profile": "Profile",
+        "reviews": "Reviews",
+        "salonProfile": "Salon profile",
+        "workspaces": "Workspaces",
+        "users": "Users",
+        "salons": "Salons",
+        "masters": "Masters",
+        "moderation": "Moderation"
+      }
+    },
+    "footer": {
+      "tagline": "A platform for renting workspaces in beauty salons. Find your perfect space for creativity.",
+      "forMasters": {
+        "title": "For masters",
+        "findWorkspace": "Find a workspace",
+        "createProfile": "Create a profile",
+        "allSalons": "All salons"
+      },
+      "forOwners": {
+        "title": "For owners",
+        "listSalon": "List a salon",
+        "findMaster": "Find a master",
+        "pricing": "Pricing"
+      },
+      "contacts": {
+        "title": "Contacts"
+      },
+      "copyright": "© 2024 BeautySpace. All rights reserved.",
+      "privacy": "Privacy policy",
+      "terms": "Terms of use"
+    },
+    "workspaces": {
+      "title": "Workspaces",
+      "empty": "No workspaces yet. Click “Add”.",
+      "status": {
+        "active": "active",
+        "hidden": "hidden"
+      },
+      "meta": {
+        "pricePerHour": "{{price}} {{currency}}/hour",
+        "priceNotSet": "Price not set",
+        "seats": "seats: {{count}}",
+        "amenities": "Amenities"
+      },
+      "dialog": {
+        "createTitle": "New workspace",
+        "editTitle": "Edit workspace"
+      },
+      "form": {
+        "title": "Title",
+        "description": "Description",
+        "pricePerHour": "Price per hour",
+        "currency": "Currency",
+        "seats": "Number of seats",
+        "status": "Status",
+        "amenities": "Amenities (comma-separated)",
+        "amenitiesPlaceholder": "WiFi, Parking, Kitchen..."
+      },
+      "errors": {
+        "loadFailed": "Failed to load workspaces",
+        "saveFailed": "Failed to save",
+        "deleteFailed": "Failed to delete",
+        "titleRequired": "Please enter a title"
+      },
+      "masterDashboard": {
+        "title": "Dashboard",
+        "welcome": "Welcome, {{name}}!",
+        "welcomeNoName": "Welcome!",
+        "cards": {
+          "avgRating": "Average rating",
+          "reviews": "Reviews"
+        },
+        "latestActions": {
+          "title": "Latest activity",
+          "placeholder": "Activity will appear here"
+        },
+        "errors": {
+          "loadFailed": "Failed to load data"
+        }
+      },
+      "masterProfile": {
+        "title": "Master profile",
+        "subtitle": "Fill in the information — it will be visible to clients",
+        "sections": {
+          "basic": "Basic",
+          "contacts": "Contacts and bio"
+        },
+        "form": {
+          "displayName": "Name (display name)",
+          "avatar": "Avatar",
+          "avatarAlt": "avatar",
+          "avatarHint": "JPG/PNG/WEBP, up to 2MB",
+          "phone": "Phone",
+          "city": "City",
+          "experienceYears": "Experience (years)",
+          "experiencePlaceholder": "For example: 5",
+          "specialties": "Specialties",
+          "specialtiesPlaceholder": "e.g.: nails, brows, makeup...",
+          "specialtiesHint": "You can list them separated by commas — they will be shown on the master card.",
+          "about": "About",
+          "instagram": "Instagram (link or username)",
+          "instagramPlaceholder": "e.g.: https://instagram.com/username or @username",
+          "facebook": "Facebook (link or username)",
+          "facebookPlaceholder": "e.g.: https://www.facebook.com/username or @username"
+        },
+        "toasts": {
+          "avatarUploaded": "Avatar uploaded"
+        },
+        "errors": {
+          "loadFailed": "Failed to load profile",
+          "saveFailed": "Failed to save",
+          "avatarUploadTitle": "Upload error",
+          "avatarUploadFailed": "Failed to upload avatar"
+        }
+      },
+      "masterReviews": {
+        "title": "Master reviews",
+        "errors": {
+          "loadFailed": "Failed to load master profile"
+        },
+        "summaryAvg": "Average rating",
+        "leaveTitleSalon": "Leave a review for a salon",
+        "leaveTitleMaster": "Leave a review for a master",
+        "chooseSalon": "Choose a salon",
+        "chooseMaster": "Choose a master",
+        "placeholderSalon": "Search salons...",
+        "placeholderMaster": "Search masters...",
+        "searchPlaceholder": "Type a name...",
+        "hintTypeToSearch": "Start typing to see suggestions.",
+        "ratingLabel": "Rating",
+        "commentLabel": "Comment",
+        "commentPlaceholder": "Write a review (optional)",
+        "submit": "Submit",
+        "submitting": "Submitting...",
+        "restrictions": "Limits: you can’t review yourself and only 1 review per master↔salon pair.",
+        "listTitle": "Reviews",
+        "loading": "Loading…",
+        "empty": "No reviews yet.",
+        "from": "From",
+        "failedLoadTitle": "Failed to load reviews",
+        "failedLoadDesc": "Failed to load reviews",
+        "pickRecipient": "Choose a recipient",
+        "selfReviewForbidden": "You can’t leave a review for yourself",
+        "sent": "Review submitted",
+        "sendFailedTitle": "Failed to submit review",
+        "comboSearchFailed": "Search failed",
+        "comboSearching": "Searching...",
+        "comboEmpty": "Nothing found"
+      },
+      "salonDashboard": {
+        "title": "Salon dashboard",
+        "subtitle": "Manage your salon",
+        "cards": {
+          "workspaces": "Workspaces",
+          "activeWorkspaces": "Active workspaces",
+          "avgRating": "Average rating",
+          "reviews": "Reviews"
+        },
+        "activity": {
+          "title": "Recent activity",
+          "placeholder": "Activity will appear here"
+        },
+        "errors": {
+          "loadFailed": "Failed to load salon data"
+        }
+      },
+      "salonProfile": {
+        "title": "Salon profile",
+        "subtitle": "Fill in details — they will be shown on the salon page",
+        "sections": {
+          "main": "Basics",
+          "data": "Salon details"
+        },
+        "fields": {
+          "displayName": {
+            "label": "Name (display name)",
+            "placeholder": "e.g. Beauty Studio Luxe"
+          },
+          "avatar": {
+            "label": "Avatar",
+            "hint": "JPG/PNG/WEBP, up to 2MB"
+          },
+          "salonName": {
+            "label": "Salon name",
+            "placeholder": "e.g. Beauty Studio Luxe"
+          },
+          "phone": {
+            "label": "Phone",
+            "placeholder": "+372 ..."
+          },
+          "website": {
+            "label": "Website",
+            "placeholder": "https://..."
+          },
+          "city": {
+            "label": "City",
+            "placeholder": "Tallinn"
+          },
+          "address": {
+            "label": "Address",
+            "placeholder": "Street, House, etc."
+          },
+          "description": {
+            "label": "Description",
+            "placeholder": "Short info about the salon, schedule, rules, etc."
+          },
+          "rentalTerms": {
+            "label": "Rental terms",
+            "placeholder": "e.g. hourly/monthly, cancellation policy, deposit, 24/7 access, etc."
+          },
+          "inventory": {
+            "label": "Inventory you can provide to a master",
+            "placeholder": "e.g. Hair dryer / Lamp / Sterilizer",
+            "add": "Add",
+            "empty": "Empty for now. Add a few items.",
+            "removeAria": "Remove {{item}}"
+          }
+        },
+        "toasts": {
+          "avatarUploaded": "Avatar uploaded"
+        },
+        "errors": {
+          "loadFailed": "Failed to load salon profile",
+          "saveTitle": "Save error",
+          "saveFailed": "Failed to save salon profile",
+          "uploadTitle": "Upload error",
+          "uploadFailed": "Failed to upload avatar"
+        }
+      },
+      "salonReviews": {
+        "title": "Salon reviews",
+        "errors": {
+          "loadFailed": "Failed to load salon profile"
+        },
+        "summaryAvg": "Average rating",
+        "leaveTitleSalon": "Leave a review for a salon",
+        "leaveTitleMaster": "Leave a review for a master",
+        "chooseSalon": "Choose a salon",
+        "chooseMaster": "Choose a master",
+        "placeholderSalon": "Search salons...",
+        "placeholderMaster": "Search masters...",
+        "searchPlaceholder": "Type a name...",
+        "hintTypeToSearch": "Start typing to see suggestions.",
+        "ratingLabel": "Rating",
+        "commentLabel": "Comment",
+        "commentPlaceholder": "Write a review (optional)",
+        "submit": "Submit",
+        "submitting": "Submitting...",
+        "restrictions": "Limits: you can’t review yourself and only 1 review per master↔salon pair.",
+        "listTitle": "Reviews",
+        "loading": "Loading…",
+        "empty": "No reviews yet.",
+        "from": "From",
+        "failedLoadTitle": "Failed to load reviews",
+        "failedLoadDesc": "Failed to load reviews",
+        "pickRecipient": "Choose a recipient",
+        "selfReviewForbidden": "You can’t leave a review for yourself",
+        "sent": "Review submitted",
+        "sendFailedTitle": "Failed to submit review",
+        "comboSearchFailed": "Search failed",
+        "comboSearching": "Searching...",
+        "comboEmpty": "Nothing found"
+      },
+      "salonWorkspaces": {
+        "title": "Workspaces",
+        "subtitle": "Add and edit workspaces available for rent",
+        "add": "Add",
+        "list": {
+          "title": "List",
+          "empty": "No workspaces yet. Click “Add”."
+        },
+        "item": {
+          "currency": "currency",
+          "seats": "seats",
+          "active": "active",
+          "hidden": "hidden",
+          "amenities": "Amenities"
+        },
+        "actions": {
+          "edit": "Edit",
+          "delete": "Delete"
+        },
+        "dialog": {
+          "createTitle": "New workspace",
+          "editTitle": "Edit workspace"
+        },
+        "form": {
+          "title": "Title",
+          "description": "Description",
+          "rentTypes": "Rental types",
+          "loadingRates": "Loading rates...",
+          "pricePlaceholder": "Price",
+          "currency": "Currency",
+          "seats": "Seats",
+          "status": "Status",
+          "statusActive": "Active",
+          "statusHidden": "Hidden",
+          "amenities": "Amenities (comma-separated)",
+          "amenitiesPlaceholder": "WiFi, Parking, Kitchen..."
+        },
+        "errors": {
+          "loadFailed": "Failed to load workspaces",
+          "loadRatesFailed": "Failed to load rates",
+          "saveFailed": "Failed to save",
+          "deleteFailed": "Failed to delete",
+          "needTitle": "Please enter a title",
+          "needRateType": {
+            "title": "Choose at least one rental type",
+            "desc": "For example: Hourly or Shift"
+          },
+          "badPrice": {
+            "title": "Invalid price",
+            "desc": "Check the price for: {{rate}}"
+          }
+        }
+      },
+      "workspaceRates": {
+        "hourly": "Hourly",
+        "shift": "Shift",
+        "short_term": "Short-term",
+        "long_term": "Long-term"
+      }
+    },
+    "admin": {
+      "common": {
+        "userName": "Administrator",
+        "status": {
+          "active": "active",
+          "blocked": "blocked",
+          "hidden": "hidden"
+        },
+        "roles": {
+          "master": "Master",
+          "salon": "Salon",
+          "admin": "Admin"
+        }
+      },
+      "dashboard": {
+        "userName": "Administrator",
+        "title": "Admin Dashboard",
+        "subtitle": "Platform management",
+        "errors": {
+          "loadStats": "Failed to load statistics"
+        },
+        "cards": {
+          "usersTotal": "Total users",
+          "salonsTotal": "Salons",
+          "mastersTotal": "Masters",
+          "pendingModeration": "Pending moderation"
+        },
+        "activeUsers": {
+          "title": "Active users",
+          "new": "New: {{n7}} in 7 days · {{n30}} in 30 days"
+        },
+        "workspaces": {
+          "title": "Listings",
+          "active": "Active: {{active}}"
+        }
+      },
+      "masters": {
+        "title": "Masters",
+        "subtitle": "List of master accounts",
+        "errors": {
+          "load": "Failed to load masters",
+          "update": "Failed to update master"
+        },
+        "toasts": {
+          "activated": "Master activated",
+          "blocked": "Master blocked"
+        },
+        "search": {
+          "title": "Search",
+          "placeholder": "Search by email or name",
+          "refresh": "Refresh"
+        },
+        "found": "Found: {{count}}",
+        "table": {
+          "id": "ID",
+          "name": "Name",
+          "email": "Email",
+          "city": "City",
+          "status": "Status",
+          "actions": "Actions"
+        },
+        "actions": {
+          "block": "Block",
+          "activate": "Activate"
+        }
+      },
+      "salons": {
+        "title": "Salons",
+        "subtitle": "List of salon accounts",
+        "errors": {
+          "load": "Failed to load salons",
+          "update": "Failed to update salon"
+        },
+        "toasts": {
+          "activated": "Salon activated",
+          "blocked": "Salon blocked"
+        },
+        "search": {
+          "title": "Search",
+          "placeholder": "Search by email or name",
+          "refresh": "Refresh"
+        },
+        "found": "Found: {{count}}",
+        "table": {
+          "id": "ID",
+          "salon": "Salon",
+          "email": "Email",
+          "city": "City",
+          "status": "Status",
+          "actions": "Actions"
+        },
+        "actions": {
+          "block": "Block",
+          "activate": "Activate"
+        }
+      },
+      "users": {
+        "title": "Users",
+        "subtitle": "Account management: roles and access",
+        "errors": {
+          "load": "Failed to load users",
+          "update": "Failed to update user",
+          "updateRole": "Failed to update role"
+        },
+        "toasts": {
+          "activated": "User activated",
+          "blocked": "User blocked",
+          "roleChanged": "Role changed to “{{role}}”"
+        },
+        "filters": {
+          "title": "Filters",
+          "searchPlaceholder": "Search by email or name",
+          "rolePlaceholder": "Role",
+          "statusPlaceholder": "Status",
+          "roles": {
+            "all": "All roles"
+          },
+          "status": {
+            "all": "All"
+          }
+        },
+        "found": "Found: {{count}}",
+        "table": {
+          "id": "ID",
+          "email": "Email",
+          "role": "Role",
+          "status": "Status",
+          "profile": "Profile (short)",
+          "actions": "Actions"
+        },
+        "actions": {
+          "block": "Block",
+          "activate": "Activate"
+        },
+        "profile": {
+          "masterCity": "📍 {{city}}",
+          "masterPhone": " · ☎️ {{phone}}",
+          "salonCity": " · 📍 {{city}}"
+        }
+      },
+      "moderation": {
+        "title": "Moderation & control",
+        "subtitle": "Reviews, listings and data quality",
+        "tabs": {
+          "reviews": "Reviews",
+          "workspaces": "Listings",
+          "quality": "Quality"
+        },
+        "common": {
+          "refresh": "Refresh"
+        },
+        "errors": {
+          "loadReviews": "Failed to load reviews",
+          "loadWorkspaces": "Failed to load listings",
+          "loadQuality": "Failed to load report",
+          "actionFailed": "Action failed",
+          "updateWorkspace": "Failed to update listing"
+        },
+        "toasts": {
+          "reviewApproved": "Review approved",
+          "reviewRejected": "Review rejected",
+          "workspaceEnabled": "Listing enabled",
+          "workspaceHidden": "Listing hidden"
+        },
+        "table": {
+          "id": "ID",
+          "actions": "Actions"
+        },
+        "actions": {
+          "approve": "Approve",
+          "reject": "Reject",
+          "hide": "Hide",
+          "show": "Show"
+        },
+        "reviews": {
+          "title": "Reviews pending moderation",
+          "pending": "Pending: {{count}}",
+          "table": {
+            "author": "Author",
+            "target": "Target",
+            "rating": "Rating",
+            "comment": "Comment"
+          }
+        },
+        "workspaces": {
+          "title": "Listings (workspaces)",
+          "searchPlaceholder": "Search by title / description / salon",
+          "found": "Found: {{count}}",
+          "table": {
+            "salon": "Salon",
+            "city": "City",
+            "title": "Title",
+            "status": "Status"
+          }
+        },
+        "quality": {
+          "title": "Data quality",
+          "subtitle": "Automatic check of profiles and listings completeness (last 200 records)",
+          "cards": {
+            "mastersIncomplete": "Incomplete masters",
+            "salonsIncomplete": "Incomplete salons",
+            "workspacesIncomplete": "Incomplete listings"
+          },
+          "topProblemsTitle": "Top issues (example)",
+          "topProblemsHint": "Open user or listing card and request missing fields",
+          "table": {
+            "type": "Type",
+            "name": "Email / Title",
+            "issues": "Issues"
+          },
+          "types": {
+            "master": "master",
+            "salon": "salon",
+            "workspace": "workspace"
+          }
+        }
+      }
+    }
+  },
+  "workspaceDetails": {
+    "backToSalon": "Back to salon",
+    "notFound": {
+      "title": "Workspace not found",
+      "back": "Go back"
+    },
+    "sections": {
+      "about": "About",
+      "amenities": "Amenities"
+    },
+    "salonCard": {
+      "title": "Salon",
+      "openSalon": "Open salon"
+    }
+  }
+}

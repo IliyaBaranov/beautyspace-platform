@@ -1,0 +1,1039 @@
+{
+  "app": {
+    "name": "BeautySpace"
+  },
+  "nav": {
+    "home": "Главная",
+    "catalog": "Каталог",
+    "salons": "Салоны",
+    "masters": "Мастера"
+  },
+  "salons": {
+    "placesCount": "{{count}} мест",
+    "title": "Салоны красоты",
+    "subtitle": "Выберите салон для аренды рабочего места",
+    "search": {
+      "placeholder": "Поиск по названию..."
+    },
+    "filters": {
+      "city": {
+        "all": "Все города"
+      }
+    },
+    "results": {
+      "found": "Найдено:",
+      "count": "салонов",
+      "empty": "Салоны не найдены. Попробуйте изменить параметры поиска."
+    }
+  },
+  "salonDetails": {
+    "backToList": "Назад к салонам",
+    "notFound": {
+      "title": "Салон не найден",
+      "back": "Вернуться к списку"
+    },
+    "meta": {
+      "reviews": "отзывов",
+      "workspaces": "рабочих мест"
+    },
+    "actions": {
+      "call": "Позвонить",
+      "write": "Написать"
+    },
+    "tabs": {
+      "about": "О салоне",
+      "workspaces": "Рабочие места",
+      "reviews": "Отзывы"
+    },
+    "about": {
+      "descriptionTitle": "Описание",
+      "amenitiesTitle": "Удобства",
+      "contactsTitle": "Контакты"
+    },
+    "workspaces": {
+      "empty": "В данном салоне пока нет доступных мест"
+    },
+    "reviews": {
+      "empty": "Пока нет отзывов"
+    }
+  },
+  "masters": {
+    "experienceYears": "{{count}} лет",
+    "title": "Мастера",
+    "subtitle": "Профессионалы индустрии красоты на нашей платформе",
+    "search": {
+      "placeholder": "Поиск по имени..."
+    },
+    "filters": {
+      "city": {
+        "all": "Все города"
+      },
+      "spec": {
+        "all": "Все специализации"
+      }
+    },
+    "spec": {
+      "colorist": "Колорист",
+      "haircuts": "Стрижки",
+      "manicure": "Маникюр",
+      "makeup": "Визаж",
+      "brows": "Брови",
+      "massage": "Массаж",
+      "cosmetology": "Косметология"
+    },
+    "results": {
+      "found": "Найдено:",
+      "count": "мастеров",
+      "empty": "Мастера не найдены. Попробуйте изменить параметры поиска."
+    }
+  },
+  "masterDetails": {
+    "backToList": "Назад к мастерам",
+    "notFound": {
+      "title": "Мастер не найден"
+    },
+    "meta": {
+      "reviews": "отзывов",
+      "yearsExp": "лет опыта"
+    },
+    "actions": {
+      "call": "Позвонить",
+      "write": "Написать"
+    },
+    "tabs": {
+      "portfolio": "Портфолио",
+      "reviews": "Отзывы"
+    },
+    "portfolio": {
+      "empty": "Портфолио пока пустое",
+      "itemAlt": "Работа {{index}}"
+    },
+    "reviews": {
+      "empty": "Пока нет отзывов"
+    }
+  },
+  "catalog": {
+    "title": "Каталог рабочих мест",
+    "subtitle": "Найдите идеальное место для вашей работы",
+    "search": {
+      "placeholder": "Поиск по названию..."
+    },
+    "filters": {
+      "button": "Фильтры",
+      "title": "Фильтры",
+      "reset": "Сбросить",
+      "city": {
+        "label": "Город",
+        "all": "Все города"
+      },
+      "district": {
+        "label": "Район",
+        "placeholder": "Например: Центр"
+      },
+      "type": {
+        "label": "Тип места",
+        "all": "Все типы"
+      },
+      "rental": {
+        "label": "Формат аренды",
+        "any": "Любой формат"
+      },
+      "price": {
+        "minLabel": "Цена от",
+        "maxLabel": "Цена до",
+        "minPlaceholder": "0",
+        "maxPlaceholder": ""
+      },
+      "date": {
+        "from": "Дата от",
+        "to": "Дата до"
+      }
+    },
+    "sort": {
+      "newest": "Сначала новые",
+      "priceAsc": "Цена: по возрастанию",
+      "priceDesc": "Цена: по убыванию",
+      "rating": "По рейтингу"
+    },
+    "results": {
+      "found": "Найдено:",
+      "places": "мест",
+      "empty": "По вашему запросу ничего не найдено. Попробуйте изменить фильтры."
+    },
+    "cities": {
+      "moscow": "Москва",
+      "spb": "Санкт-Петербург",
+      "krasnodar": "Краснодар",
+      "ekb": "Екатеринбург",
+      "nsk": "Новосибирск"
+    },
+    "types": {
+      "hairdresser": "Парикмахер",
+      "manicure": "Маникюр",
+      "makeup": "Визаж",
+      "massage": "Массаж",
+      "cosmetology": "Косметология",
+      "universal": "Универсальное"
+    },
+    "rentals": {
+      "hourly": "Почасовая",
+      "daily": "Посуточная",
+      "weekly": "Понедельная",
+      "monthly": "Помесячная"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": {
+        "prefix": "Найди идеальное",
+        "highlight": "рабочее место",
+        "suffix": "для своего мастерства"
+      },
+      "subtitle": "Платформа для аренды рабочих мест в салонах красоты. Мастера находят пространство для работы, владельцы — новых арендаторов."
+    },
+    "search": {
+      "placeholder": "Город или район",
+      "button": "Найти"
+    },
+    "stats": {
+      "salons": "Салонов",
+      "masters": "Мастеров",
+      "cities": "Городов"
+    },
+    "how": {
+      "title": "Как это работает",
+      "subtitle": "Три простых шага к вашему рабочему месту",
+      "steps": {
+        "1": {
+          "title": "Выберите место",
+          "desc": "Просмотрите каталог рабочих мест и выберите подходящее"
+        },
+        "2": {
+          "title": "Свяжитесь с салоном",
+          "desc": "Договоритесь об условиях аренды напрямую с владельцем"
+        },
+        "3": {
+          "title": "Начните работать",
+          "desc": "Приступайте к работе в комфортных условиях"
+        }
+      }
+    },
+    "workspaces": {
+      "title": "Популярные места",
+      "subtitle": "Лучшие предложения для аренды",
+      "all": "Все места"
+    },
+    "salons": {
+      "title": "Топ салоны",
+      "subtitle": "Лучшие салоны на платформе",
+      "all": "Все салоны"
+    },
+    "cta": {
+      "title": "Готовы начать?",
+      "subtitle": "Присоединяйтесь к тысячам мастеров и владельцев салонов на нашей платформе",
+      "primary": "Зарегистрироваться",
+      "secondary": "Смотреть каталог"
+    }
+  },
+  "footer": {
+    "tagline": "Платформа для мастеров и салонов красоты",
+    "forMasters": {
+      "title": "Для мастеров",
+      "findWorkspace": "Найти рабочее место",
+      "createProfile": "Создать профиль",
+      "allSalons": "Все салоны"
+    },
+    "forOwners": {
+      "title": "Для владельцев салонов",
+      "listSalon": "Разместить салон",
+      "findMaster": "Найти мастера",
+      "pricing": "Тарифы"
+    },
+    "contacts": {
+      "title": "Контакты"
+    },
+    "privacy": "Политика конфиденциальности",
+    "terms": "Пользовательское соглашение",
+    "copyright": "© 2026 BeautySpace. Все права защищены."
+  },
+  "auth": {
+    "register_button": "Зарегистрироваться",
+    "login_button": "Войти",
+    "logout": "Выйти",
+    "dashboard": "Дашборд",
+    "profile": "Профиль",
+    "guest": "Гость",
+    "backToLogin": "Вернуться к входу",
+    "fields": {
+      "name": {
+        "label": "Имя",
+        "placeholder": "Ваше имя"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "your@email.com"
+      },
+      "password": {
+        "label": "Пароль",
+        "placeholder": "••••••••",
+        "min8Placeholder": "Минимум 8 символов"
+      }
+    },
+    "login": {
+      "title": "Добро пожаловать",
+      "subtitle": "Войдите в свой аккаунт",
+      "forgotLink": "Забыли пароль?",
+      "submit": "Войти",
+      "noAccount": "Ещё нет аккаунта?",
+      "registerLink": "Зарегистрироваться",
+      "heroAlt": "Салон красоты",
+      "heroTitle": "Ваше пространство для творчества",
+      "heroSubtitle": "Арендуйте рабочие места в лучших салонах красоты вашего города",
+      "toast": {
+        "successTitle": "Успешный вход",
+        "errorTitle": "Ошибка входа",
+        "errorDesc": "Не удалось войти"
+      }
+    },
+    "register": {
+      "title": "Создать аккаунт",
+      "subtitle": "Выберите тип аккаунта",
+      "submit": "Зарегистрироваться",
+      "haveAccount": "Уже есть аккаунт?",
+      "loginLink": "Войти",
+      "heroAlt": "Бьюти индустрия",
+      "heroTitle": "Присоединяйтесь к BeautySpace",
+      "heroSubtitle": "Тысячи мастеров и салонов уже с нами. Начните свой путь сегодня!",
+      "toast": {
+        "successTitle": "Аккаунт создан",
+        "errorTitle": "Ошибка регистрации",
+        "errorDesc": "Не удалось зарегистрироваться"
+      }
+    },
+    "roles": {
+      "master": {
+        "title": "Мастер",
+        "subtitle": "Ищу рабочее место"
+      },
+      "salon": {
+        "title": "Владелец",
+        "subtitle": "Сдаю рабочие места"
+      }
+    },
+    "forgot": {
+      "title": "Восстановление пароля",
+      "subtitle": "Введите email, и мы отправим вам ссылку для сброса пароля",
+      "submit": "Отправить ссылку",
+      "success": {
+        "title": "Письмо отправлено",
+        "sentTo": "Мы отправили ссылку для восстановления пароля на",
+        "devHint": "Для локальной разработки (без email) откройте ссылку:"
+      },
+      "toast": {
+        "doneTitle": "Готово",
+        "doneDescFallback": "Если email существует, ссылка отправлена",
+        "errorDesc": "Не удалось отправить письмо"
+      }
+    },
+    "reset": {
+      "title": "Сброс пароля",
+      "subtitle": "Введите новый пароль для вашего аккаунта",
+      "fields": {
+        "newPassword": "Новый пароль",
+        "repeatPassword": "Повторите пароль"
+      },
+      "submit": "Сохранить пароль",
+      "success": {
+        "title": "Пароль обновлён",
+        "subtitle": "Теперь вы можете войти с новым паролем.",
+        "toLogin": "Перейти к входу"
+      },
+      "errors": {
+        "missingToken": "В ссылке отсутствует токен восстановления",
+        "min6": "Пароль должен быть минимум 6 символов",
+        "notMatch": "Пароли не совпадают"
+      },
+      "toast": {
+        "doneTitle": "Готово",
+        "doneDesc": "Пароль обновлён",
+        "errorDesc": "Не удалось обновить пароль"
+      }
+    }
+  },
+  "lang": {
+    "ru": "Рус",
+    "en": "Eng",
+    "et": "Est"
+  },
+  "seo": {
+    "home": {
+      "title": "BeautySpace — аренда рабочих мест",
+      "description": "Платформа аренды рабочих мест для бьюти мастеров и салонов красоты."
+    },
+    "catalog": {
+      "title": "Каталог — BeautySpace",
+      "description": "Поиск и фильтры по рабочим местам."
+    },
+    "salons": {
+      "title": "Салоны — BeautySpace",
+      "description": "Каталог салонов красоты."
+    },
+    "masters": {
+      "title": "Мастера — BeautySpace",
+      "description": "Каталог бьюти мастеров."
+    },
+    "login": {
+      "title": "Вход — BeautySpace",
+      "description": "Войдите в систему."
+    },
+    "register": {
+      "title": "Регистрация — BeautySpace",
+      "description": "Создайте аккаунт."
+    }
+  },
+  "common": {
+    "reviewsCount": "{{count}} отзывов",
+    "error": "Ошибка",
+    "loading": "Загрузка...",
+    "uploading": "Загрузка...",
+    "delete": "Удалить",
+    "deleted": "Удалено",
+    "saving": "Сохранение...",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "add": "Добавить",
+    "edit": "Редактировать",
+    "created": "Создано",
+    "updated": "Обновлено",
+    "saved": "Сохранено",
+    "upload": "Загрузить",
+    "noUserData": "Нет данных пользователя",
+    "sending": "Отправляем...",
+    "loadError": "Ошибка загрузки",
+    "back": "Назад",
+    "user": "Пользователь"
+  },
+  "workspace": {
+    "availability": {
+      "free": "Свободно",
+      "busy": "Занято"
+    },
+    "cta": {
+      "book": "Просмотреть"
+    },
+    "types": {
+      "hairdresser": "Парикмахер",
+      "manicure": "Маникюр",
+      "makeup": "Визаж",
+      "massage": "Массаж",
+      "cosmetology": "Косметология",
+      "universal": "Универсальное"
+    },
+    "rentalTypes": {
+      "hourly": "Почасовая",
+      "daily": "Посуточная",
+      "weekly": "Понедельная",
+      "monthly": "Помесячная"
+    },
+    "priceUnits": {
+      "hour": "/час",
+      "day": "/день",
+      "week": "/неделя",
+      "month": "/месяц"
+    },
+    "gallery": {
+      "title": "Галерея",
+      "savingOrder": "Сохраняю порядок...",
+      "uploadCta": "Загрузить фото",
+      "hint": "Перетаскивай карточки мышкой, чтобы менять порядок. Первое фото — обложка.",
+      "cover": "Обложка",
+      "makeCover": "Обложка",
+      "empty": "Пока нет фото. Загрузите первые работы.",
+      "toasts": {
+        "orderSaved": "Порядок сохранён",
+        "photosUploaded": "Фото загружены"
+      }
+    },
+    "errors": {
+      "loadFailed": "Не удалось загрузить галерею",
+      "orderSaveFailed": "Не удалось сохранить порядок",
+      "uploadTitle": "Ошибка загрузки",
+      "uploadFailed": "Не удалось загрузить фото",
+      "deleteFailed": "Не удалось удалить"
+    },
+    "roles": {
+      "salonOwner": "Владелец салона",
+      "master": "Мастер",
+      "admin": "Администратор",
+      "fallback": {
+        "master": "Мастер",
+        "salon": "Салон"
+      }
+    },
+    "dashboard": {
+      "actions": {
+        "toggleSidebar": "Свернуть/развернуть меню"
+      },
+      "user": {
+        "fallbackName": "Пользователь"
+      },
+      "nav": {
+        "dashboard": "Дашборд",
+        "profile": "Профиль",
+        "reviews": "Отзывы",
+        "salonProfile": "Профиль салона",
+        "workspaces": "Рабочие места",
+        "users": "Пользователи",
+        "salons": "Салоны",
+        "masters": "Мастера",
+        "moderation": "Модерация"
+      }
+    },
+    "footer": {
+      "tagline": "Платформа для аренды рабочих мест в салонах красоты. Найди своё идеальное пространство для творчества.",
+      "forMasters": {
+        "title": "Для мастеров",
+        "findWorkspace": "Найти рабочее место",
+        "createProfile": "Создать профиль",
+        "allSalons": "Все салоны"
+      },
+      "forOwners": {
+        "title": "Для владельцев",
+        "listSalon": "Разместить салон",
+        "findMaster": "Найти мастера",
+        "pricing": "Тарифы"
+      },
+      "contacts": {
+        "title": "Контакты"
+      },
+      "copyright": "© 2024 BeautySpace. Все права защищены.",
+      "privacy": "Политика конфиденциальности",
+      "terms": "Условия использования"
+    },
+    "workspaces": {
+      "title": "Рабочие места",
+      "empty": "Пока нет рабочих мест. Нажми “Добавить”.",
+      "status": {
+        "active": "активно",
+        "hidden": "скрыто"
+      },
+      "meta": {
+        "pricePerHour": "{{price}} {{currency}}/час",
+        "priceNotSet": "Цена не указана",
+        "seats": "мест: {{count}}",
+        "amenities": "Удобства"
+      },
+      "dialog": {
+        "createTitle": "Новое рабочее место",
+        "editTitle": "Редактировать рабочее место"
+      },
+      "form": {
+        "title": "Название",
+        "description": "Описание",
+        "pricePerHour": "Цена за час",
+        "currency": "Валюта",
+        "seats": "Кол-во мест",
+        "status": "Статус",
+        "amenities": "Удобства (через запятую)",
+        "amenitiesPlaceholder": "WiFi, Parking, Kitchen..."
+      },
+      "errors": {
+        "loadFailed": "Не удалось загрузить рабочие места",
+        "saveFailed": "Не удалось сохранить",
+        "deleteFailed": "Не удалось удалить",
+        "titleRequired": "Укажи название"
+      },
+      "masterDashboard": {
+        "title": "Дашборд",
+        "welcome": "Добро пожаловать, {{name}}!",
+        "welcomeNoName": "Добро пожаловать!",
+        "cards": {
+          "avgRating": "Средний рейтинг",
+          "reviews": "Отзывов"
+        },
+        "latestActions": {
+          "title": "Последние действия",
+          "placeholder": "Здесь будет отображаться активность"
+        },
+        "errors": {
+          "loadFailed": "Не удалось загрузить данные"
+        }
+      },
+      "masterProfile": {
+        "title": "Профиль мастера",
+        "subtitle": "Заполните информацию — она будет видна клиентам",
+        "sections": {
+          "basic": "Основное",
+          "contacts": "Контакты и описание"
+        },
+        "form": {
+          "displayName": "Имя (display name)",
+          "avatar": "Аватар",
+          "avatarAlt": "avatar",
+          "avatarHint": "JPG/PNG/WEBP, до 2MB",
+          "phone": "Телефон",
+          "city": "Город",
+          "experienceYears": "Опыт работы (лет)",
+          "experiencePlaceholder": "Например: 5",
+          "specialties": "Специализации",
+          "specialtiesPlaceholder": "Напр: ногти, брови, визаж...",
+          "specialtiesHint": "Можно перечислить через запятую — они будут видны в карточке мастера.",
+          "about": "О себе",
+          "instagram": "Instagram (ссылка или ник)",
+          "instagramPlaceholder": "Напр: https://instagram.com/username или @username",
+          "facebook": "Facebook (ссылка или ник)",
+          "facebookPlaceholder": "Напр: https://www.facebook.com/username или @username"
+        },
+        "toasts": {
+          "avatarUploaded": "Аватар загружен"
+        },
+        "errors": {
+          "loadFailed": "Не удалось загрузить профиль",
+          "saveFailed": "Не удалось сохранить",
+          "avatarUploadTitle": "Ошибка загрузки",
+          "avatarUploadFailed": "Не удалось загрузить аватар"
+        }
+      },
+      "masterReviews": {
+        "title": "Отзывы о мастере",
+        "errors": {
+          "loadFailed": "Не удалось загрузить профиль мастера"
+        },
+        "summaryAvg": "Средний рейтинг",
+        "leaveTitleSalon": "Оставить отзыв салону",
+        "leaveTitleMaster": "Оставить отзыв мастеру",
+        "chooseSalon": "Выбери салон",
+        "chooseMaster": "Выбери мастера",
+        "placeholderSalon": "Найти салон...",
+        "placeholderMaster": "Найти мастера...",
+        "searchPlaceholder": "Введите название...",
+        "hintTypeToSearch": "Начни вводить — появятся варианты.",
+        "ratingLabel": "Оценка",
+        "commentLabel": "Комментарий",
+        "commentPlaceholder": "Напишите отзыв (необязательно)",
+        "submit": "Отправить",
+        "submitting": "Отправка...",
+        "restrictions": "Ограничения: нельзя оставить отзыв самому себе и только 1 отзыв на пару мастер↔салон.",
+        "listTitle": "Отзывы",
+        "loading": "Загрузка…",
+        "empty": "Пока нет отзывов.",
+        "from": "От",
+        "failedLoadTitle": "Не удалось загрузить отзывы",
+        "failedLoadDesc": "Ошибка загрузки отзывов",
+        "pickRecipient": "Выбери получателя",
+        "selfReviewForbidden": "Нельзя оставить отзыв самому себе",
+        "sent": "Отзыв отправлен",
+        "sendFailedTitle": "Не удалось отправить отзыв",
+        "comboSearchFailed": "Поиск не удался",
+        "comboSearching": "Поиск...",
+        "comboEmpty": "Ничего не найдено"
+      },
+      "salonDashboard": {
+        "title": "Дашборд салона",
+        "subtitle": "Управляйте своим салоном",
+        "cards": {
+          "workspaces": "Рабочих мест",
+          "activeWorkspaces": "Активных мест",
+          "avgRating": "Средний рейтинг",
+          "reviews": "Отзывов"
+        },
+        "activity": {
+          "title": "Последние действия",
+          "placeholder": "Здесь будет отображаться активность"
+        },
+        "errors": {
+          "loadFailed": "Не удалось загрузить данные салона"
+        }
+      },
+      "salonProfile": {
+        "title": "Профиль салона",
+        "subtitle": "Заполните данные — они будут отображаться на странице салона",
+        "sections": {
+          "main": "Основное",
+          "data": "Данные салона"
+        },
+        "fields": {
+          "displayName": {
+            "label": "Название (display name)",
+            "placeholder": "Напр: Beauty Studio Luxe"
+          },
+          "avatar": {
+            "label": "Аватар",
+            "hint": "JPG/PNG/WEBP, до 2MB"
+          },
+          "salonName": {
+            "label": "Название салона",
+            "placeholder": "Напр: Beauty Studio Luxe"
+          },
+          "phone": {
+            "label": "Телефон",
+            "placeholder": "+372 ..."
+          },
+          "website": {
+            "label": "Website",
+            "placeholder": "https://..."
+          },
+          "city": {
+            "label": "Город",
+            "placeholder": "Tallinn"
+          },
+          "address": {
+            "label": "Адрес",
+            "placeholder": "Street, House, etc."
+          },
+          "description": {
+            "label": "Описание",
+            "placeholder": "Коротко о салоне, график, условия и т.д."
+          },
+          "rentalTerms": {
+            "label": "Условия аренды",
+            "placeholder": "Напр: оплата почасовая/помесячная, правила отмены, депозит, доступ 24/7 и т.д."
+          },
+          "inventory": {
+            "label": "Инвентарь, который можно предоставить мастеру",
+            "placeholder": "Напр: Фен / Лампа / Стерилизатор",
+            "add": "Добавить",
+            "empty": "Пока пусто. Добавь несколько пунктов.",
+            "removeAria": "Удалить {{item}}"
+          }
+        },
+        "toasts": {
+          "avatarUploaded": "Аватар загружен"
+        },
+        "errors": {
+          "loadFailed": "Не удалось загрузить профиль салона",
+          "saveTitle": "Ошибка сохранения",
+          "saveFailed": "Не удалось сохранить профиль салона",
+          "uploadTitle": "Ошибка загрузки",
+          "uploadFailed": "Не удалось загрузить аватар"
+        }
+      },
+      "salonReviews": {
+        "title": "Отзывы о салоне",
+        "errors": {
+          "loadFailed": "Не удалось загрузить профиль салона"
+        },
+        "summaryAvg": "Средний рейтинг",
+        "leaveTitleSalon": "Оставить отзыв салону",
+        "leaveTitleMaster": "Оставить отзыв мастеру",
+        "chooseSalon": "Выбери салон",
+        "chooseMaster": "Выбери мастера",
+        "placeholderSalon": "Найти салон...",
+        "placeholderMaster": "Найти мастера...",
+        "searchPlaceholder": "Введите название...",
+        "hintTypeToSearch": "Начни вводить — появятся варианты.",
+        "ratingLabel": "Оценка",
+        "commentLabel": "Комментарий",
+        "commentPlaceholder": "Напишите отзыв (необязательно)",
+        "submit": "Отправить",
+        "submitting": "Отправка...",
+        "restrictions": "Ограничения: нельзя оставить отзыв самому себе и только 1 отзыв на пару мастер↔салон.",
+        "listTitle": "Отзывы",
+        "loading": "Загрузка…",
+        "empty": "Пока нет отзывов.",
+        "from": "От",
+        "failedLoadTitle": "Не удалось загрузить отзывы",
+        "failedLoadDesc": "Ошибка загрузки отзывов",
+        "pickRecipient": "Выбери получателя",
+        "selfReviewForbidden": "Нельзя оставить отзыв самому себе",
+        "sent": "Отзыв отправлен",
+        "sendFailedTitle": "Не удалось отправить отзыв",
+        "comboSearchFailed": "Поиск не удался",
+        "comboSearching": "Поиск...",
+        "comboEmpty": "Ничего не найдено"
+      },
+      "salonWorkspaces": {
+        "title": "Рабочие места",
+        "subtitle": "Добавляйте и редактируйте рабочие места, которые доступны для аренды",
+        "add": "Добавить",
+        "list": {
+          "title": "Список",
+          "empty": "Пока нет рабочих мест. Нажми “Добавить”."
+        },
+        "item": {
+          "currency": "валюта",
+          "seats": "мест",
+          "active": "активно",
+          "hidden": "скрыто",
+          "amenities": "Удобства"
+        },
+        "actions": {
+          "edit": "Редактировать",
+          "delete": "Удалить"
+        },
+        "dialog": {
+          "createTitle": "Новое рабочее место",
+          "editTitle": "Редактировать рабочее место"
+        },
+        "form": {
+          "title": "Название",
+          "description": "Описание",
+          "rentTypes": "Типы аренды",
+          "loadingRates": "Загрузка тарифов...",
+          "pricePlaceholder": "Цена",
+          "currency": "Валюта",
+          "seats": "Кол-во мест",
+          "status": "Статус",
+          "statusActive": "Активно",
+          "statusHidden": "Скрыто",
+          "amenities": "Удобства (через запятую)",
+          "amenitiesPlaceholder": "WiFi, Parking, Kitchen..."
+        },
+        "errors": {
+          "loadFailed": "Не удалось загрузить рабочие места",
+          "loadRatesFailed": "Не удалось загрузить тарифы",
+          "saveFailed": "Не удалось сохранить",
+          "deleteFailed": "Не удалось удалить",
+          "needTitle": "Укажи название",
+          "needRateType": {
+            "title": "Выбери хотя бы один тип аренды",
+            "desc": "Например: Почасовая или Посменная"
+          },
+          "badPrice": {
+            "title": "Некорректная цена",
+            "desc": "Проверь цену для тарифа: {{rate}}"
+          }
+        }
+      },
+      "workspaceRates": {
+        "hourly": "Почасовая",
+        "shift": "Посменная",
+        "short_term": "Краткосрочная",
+        "long_term": "Долгосрочная"
+      }
+    },
+    "admin": {
+      "common": {
+        "userName": "Администратор",
+        "status": {
+          "active": "active",
+          "blocked": "blocked",
+          "hidden": "hidden"
+        },
+        "roles": {
+          "master": "Мастер",
+          "salon": "Салон",
+          "admin": "Админ"
+        }
+      },
+      "dashboard": {
+        "userName": "Администратор",
+        "title": "Админ панель",
+        "subtitle": "Управление платформой",
+        "errors": {
+          "loadStats": "Не удалось загрузить статистику"
+        },
+        "cards": {
+          "usersTotal": "Всего пользователей",
+          "salonsTotal": "Салонов",
+          "mastersTotal": "Мастеров",
+          "pendingModeration": "На модерации"
+        },
+        "activeUsers": {
+          "title": "Активные пользователи",
+          "new": "Новые: {{n7}} за 7 дней · {{n30}} за 30 дней"
+        },
+        "workspaces": {
+          "title": "Объявления",
+          "active": "Активные: {{active}}"
+        }
+      },
+      "masters": {
+        "title": "Мастера",
+        "subtitle": "Список аккаунтов мастеров",
+        "errors": {
+          "load": "Не удалось загрузить мастеров",
+          "update": "Не удалось обновить мастера"
+        },
+        "toasts": {
+          "activated": "Мастер активирован",
+          "blocked": "Мастер заблокирован"
+        },
+        "search": {
+          "title": "Поиск",
+          "placeholder": "Поиск по email или имени",
+          "refresh": "Обновить"
+        },
+        "found": "Найдено: {{count}}",
+        "table": {
+          "id": "ID",
+          "name": "Имя",
+          "email": "Email",
+          "city": "Город",
+          "status": "Статус",
+          "actions": "Действия"
+        },
+        "actions": {
+          "block": "Заблокировать",
+          "activate": "Активировать"
+        }
+      },
+      "salons": {
+        "title": "Салоны",
+        "subtitle": "Список аккаунтов салонов",
+        "errors": {
+          "load": "Не удалось загрузить салоны",
+          "update": "Не удалось обновить салон"
+        },
+        "toasts": {
+          "activated": "Салон активирован",
+          "blocked": "Салон заблокирован"
+        },
+        "search": {
+          "title": "Поиск",
+          "placeholder": "Поиск по email или названию",
+          "refresh": "Обновить"
+        },
+        "found": "Найдено: {{count}}",
+        "table": {
+          "id": "ID",
+          "salon": "Салон",
+          "email": "Email",
+          "city": "Город",
+          "status": "Статус",
+          "actions": "Действия"
+        },
+        "actions": {
+          "block": "Заблокировать",
+          "activate": "Активировать"
+        }
+      },
+      "users": {
+        "title": "Пользователи",
+        "subtitle": "Управление аккаунтами: роли и доступ",
+        "errors": {
+          "load": "Не удалось загрузить пользователей",
+          "update": "Не удалось обновить пользователя",
+          "updateRole": "Не удалось обновить роль"
+        },
+        "toasts": {
+          "activated": "Пользователь активирован",
+          "blocked": "Пользователь заблокирован",
+          "roleChanged": "Роль изменена на «{{role}}»"
+        },
+        "filters": {
+          "title": "Фильтры",
+          "searchPlaceholder": "Поиск по email или имени",
+          "rolePlaceholder": "Роль",
+          "statusPlaceholder": "Статус",
+          "roles": {
+            "all": "Все роли"
+          },
+          "status": {
+            "all": "Все"
+          }
+        },
+        "found": "Найдено: {{count}}",
+        "table": {
+          "id": "ID",
+          "email": "Email",
+          "role": "Роль",
+          "status": "Статус",
+          "profile": "Профиль (кратко)",
+          "actions": "Действия"
+        },
+        "actions": {
+          "block": "Заблокировать",
+          "activate": "Активировать"
+        },
+        "profile": {
+          "masterCity": "📍 {{city}}",
+          "masterPhone": " · ☎️ {{phone}}",
+          "salonCity": " · 📍 {{city}}"
+        }
+      },
+      "moderation": {
+        "title": "Модерация и контроль",
+        "subtitle": "Отзывы, объявления и корректность данных",
+        "tabs": {
+          "reviews": "Отзывы",
+          "workspaces": "Объявления",
+          "quality": "Корректность"
+        },
+        "common": {
+          "refresh": "Обновить"
+        },
+        "errors": {
+          "loadReviews": "Не удалось загрузить отзывы",
+          "loadWorkspaces": "Не удалось загрузить объявления",
+          "loadQuality": "Не удалось загрузить отчет",
+          "actionFailed": "Не удалось выполнить действие",
+          "updateWorkspace": "Не удалось обновить объявление"
+        },
+        "toasts": {
+          "reviewApproved": "Отзыв одобрен",
+          "reviewRejected": "Отзыв отклонён",
+          "workspaceEnabled": "Объявление включено",
+          "workspaceHidden": "Объявление скрыто"
+        },
+        "table": {
+          "id": "ID",
+          "actions": "Действия"
+        },
+        "actions": {
+          "approve": "Одобрить",
+          "reject": "Отклонить",
+          "hide": "Скрыть",
+          "show": "Показать"
+        },
+        "reviews": {
+          "title": "Отзывы на модерации",
+          "pending": "Ожидают: {{count}}",
+          "table": {
+            "author": "Автор",
+            "target": "Кому",
+            "rating": "Оценка",
+            "comment": "Комментарий"
+          }
+        },
+        "workspaces": {
+          "title": "Объявления (рабочие места)",
+          "searchPlaceholder": "Поиск по названию/описанию/салону",
+          "found": "Найдено: {{count}}",
+          "table": {
+            "salon": "Салон",
+            "city": "Город",
+            "title": "Название",
+            "status": "Статус"
+          }
+        },
+        "quality": {
+          "title": "Корректность информации",
+          "subtitle": "Автопроверка заполненности профилей и объявлений (последние 200 записей)",
+          "cards": {
+            "mastersIncomplete": "Мастера с пропусками",
+            "salonsIncomplete": "Салоны с пропусками",
+            "workspacesIncomplete": "Объявления с пропусками"
+          },
+          "topProblemsTitle": "Топ проблем (пример)",
+          "topProblemsHint": "Откройте карточку пользователя/объявления и попросите заполнить поля",
+          "table": {
+            "type": "Тип",
+            "name": "Email/Название",
+            "issues": "Проблемы"
+          },
+          "types": {
+            "master": "master",
+            "salon": "salon",
+            "workspace": "workspace"
+          }
+        }
+      }
+    }
+  },
+  "workspaceDetails": {
+    "backToSalon": "К салону",
+    "notFound": {
+      "title": "Рабочее место не найдено",
+      "back": "Вернуться"
+    },
+    "sections": {
+      "about": "Описание",
+      "amenities": "Удобства"
+    },
+    "salonCard": {
+      "title": "Салон",
+      "openSalon": "Открыть салон"
+    }
+  }
+}
